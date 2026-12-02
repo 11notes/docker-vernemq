@@ -13,6 +13,9 @@
     },
     "built": {
       "vernemq": "https://github.com/vernemq/vernemq"
+    },
+    "comparison": {
+      "image": "vernemq/vernemq"
     }
   },
   "unraid": true,
